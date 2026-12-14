@@ -36,10 +36,10 @@ AI를 '쓰는 것'과 '잘 쓰는 것'의 차이를 재는 3단계 진단 서비
 `기획` `디자인` `데이터` `개발` &nbsp;·&nbsp; 2026.01 – 07 &nbsp;·&nbsp; BOAZ TEAM FOURKEY 팀장
 
 - **맡은 일**
-  - 기획 — 3개 Track의 서비스 구조와 평가축 설계
-  - 디자인 — Figma로 모바일·PC 전 화면 UI 설계
-  - 개발 — Figma MCP와 Codex로 프론트엔드 구현, Supabase·Vercel로 배포
-  - 데이터 — GA4·GTM·UTM 설계, BigQuery → Looker Studio 라이브 대시보드
+  - 기획 | 3개 Track의 서비스 구조와 평가축 설계
+  - 디자인 | Figma로 모바일·PC 전 화면 UI 설계
+  - 개발 | Figma MCP와 Codex로 프론트엔드 구현, Supabase·Vercel로 배포
+  - 데이터 | GA4·GTM·UTM 설계, BigQuery → Looker Studio 라이브 대시보드
 - **결과** 사용자 테스트 **146명** · 컨퍼런스 당일 이용자 **120명+**
 - **링크** [GitHub](https://github.com/jihyun119/ai-capability) · [Behance](https://www.behance.net/gallery/259277109/POOKIE-AI-) · [SlideShare](https://www.slideshare.net/slideshow/24-boaz-fourkey-ai-pookie/288881423)
 
