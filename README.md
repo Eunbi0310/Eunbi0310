@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B2B2B,100:E8553A&height=200&section=header&text=EunBi%20Woo&fontSize=56&fontColor=FFFFFF&fontAlignY=36&desc=Planning%20%C2%B7%20Data%20%C2%B7%20Design%20%C2%B7%20Dev&descSize=20&descAlignY=58" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:807978,100:E5383B&height=200&section=header&text=EunBi%20Woo&fontSize=56&fontColor=FFFFFF&fontAlignY=36&desc=Planning%20%C2%B7%20Data%20%C2%B7%20Design%20%C2%B7%20Dev&descSize=20&descAlignY=58" width="100%" alt="header"/>
 
 # 궁금한 건 데이터로 확인하고, 필요한 건 직접 만들어 봐요 👋
 
-<a href="https://www.linkedin.com/in/eunbi-woo-92907430b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://www.behance.net/gallery/259277109/POOKIE-AI-"><img src="https://img.shields.io/badge/Behance-1769FF?style=flat-square&logo=behance&logoColor=white" alt="Behance"/></a> <a href="mailto:woeeunbee@gmail.com"><img src="https://img.shields.io/badge/Email-E8553A?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/eunbi-woo-92907430b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://www.behance.net/gallery/259277109/POOKIE-AI-"><img src="https://img.shields.io/badge/Behance-1769FF?style=flat-square&logo=behance&logoColor=white" alt="Behance"/></a> <a href="mailto:woeeunbee@gmail.com"><img src="https://img.shields.io/badge/Email-E5383B?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 
 🎓 **명지대학교 경영정보학과** (2022.03 – 2026.08)
 
@@ -99,4 +99,4 @@ AI를 '쓰는 것'과 '잘 쓰는 것'의 차이를 재는 3단계 진단 서비
   <img src="./profile/stats.svg" alt="GitHub stats" />
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8553A,100:2B2B2B&height=100&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E5383B,100:807978&height=100&section=footer" width="100%" alt="footer"/>
