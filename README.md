@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C4B5FD,100:93C5FD&height=200&section=header&text=EunBi%20Woo&fontSize=56&fontColor=1F2937&fontAlignY=36&desc=Planning%20%C2%B7%20Data%20%C2%B7%20Design%20%C2%B7%20Dev&descSize=20&descAlignY=58" width="100%" alt="header"/>
+
 # 기획하고, 만들고, 데이터로 확인하는 우은비입니다 👋
 
 <a href="https://www.linkedin.com/in/eunbi-woo-92907430b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://www.behance.net/gallery/259277109/POOKIE-AI-"><img src="https://img.shields.io/badge/Behance-1769FF?style=flat-square&logo=behance&logoColor=white" alt="Behance"/></a> <a href="mailto:woeeunbee@gmail.com"><img src="https://img.shields.io/badge/Email-8A6CF0?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -13,40 +15,31 @@
 AI를 '쓰는 것'과 '잘 쓰는 것'의 차이를 재는 3단계 진단 서비스<br/>
 `기획` `디자인` `데이터` `개발` &nbsp;·&nbsp; 2026.01 – 07 &nbsp;·&nbsp; BOAZ TEAM FOURKEY 팀장
 
-- 사용자 테스트 **146명** · 컨퍼런스 당일 이용자 **120명+**
-- [GitHub](https://github.com/jihyun119/ai-capability) · [Behance](https://www.behance.net/gallery/259277109/POOKIE-AI-) · [SlideShare](https://www.slideshare.net/slideshow/24-boaz-fourkey-ai-pookie/288881423)
-
-<details>
-<summary>맡은 일 보기</summary>
-<br/>
-
-- **기획** 3개 Track의 서비스 구조와 평가축 설계
-- **디자인** Figma로 모바일·PC 전 화면 UI 설계
-- **개발** Figma MCP와 Codex로 프론트엔드 구현, Supabase·Vercel로 배포
-- **데이터** GA4·GTM·UTM 설계, BigQuery → Looker Studio 라이브 대시보드
-
-</details>
+- **맡은 일**
+  - 기획 — 3개 Track의 서비스 구조와 평가축 설계
+  - 디자인 — Figma로 모바일·PC 전 화면 UI 설계
+  - 개발 — Figma MCP와 Codex로 프론트엔드 구현, Supabase·Vercel로 배포
+  - 데이터 — GA4·GTM·UTM 설계, BigQuery → Looker Studio 라이브 대시보드
+- **결과** 사용자 테스트 **146명** · 컨퍼런스 당일 이용자 **120명+**
+- **링크** [GitHub](https://github.com/jihyun119/ai-capability) · [Behance](https://www.behance.net/gallery/259277109/POOKIE-AI-) · [SlideShare](https://www.slideshare.net/slideshow/24-boaz-fourkey-ai-pookie/288881423)
 
 ### 🍱 mealprep — 밀프렙 완주 챌린지 · 진행 중
 
 여러 끼를 한 번에 만드는 사람이 마지막 통까지 질리지 않게 돕는 서비스<br/>
 `기획` &nbsp;·&nbsp; 2026.12 ~ &nbsp;·&nbsp; AI PM 부트캠프 6조
 
-- [GitHub](https://github.com/Eunbi0310/mealprep)
+- **링크** [GitHub](https://github.com/Eunbi0310/mealprep)
 
 <br/>
 
-## 🏅 Highlights
+## 📊 Data Dashboards
 
-- 🏆 청소년데이터 분석·활용 공모전 **대상** (여성가족부장관상) · [대시보드 보기](https://public.tableau.com/views/_17650845859640/1)
-- 📄 KCI 등재 논문 **2편**
-- 🏅 학회·교내 수상 **4회**
+- [공공 생리대 최적 입지 선정](https://public.tableau.com/views/_17650845859640/1) — 🏆 제2회 청소년데이터 분석·활용 공모전 **대상** (여성가족부장관상) · 서비스 권역 커버율 41.64% → 88.74%
+- [고령 인구를 위한 AI 기반 공공 온디맨드 모빌리티 서비스 제안](https://public.tableau.com/views/AI_17624895490700/sheet0)
 
-<details>
-<summary>수상 · 논문 · 대시보드 전체 보기</summary>
 <br/>
 
-**수상**
+## 🏆 Awards
 
 | 연도 | 내용 | 기관 |
 |:---:|---|---|
@@ -56,29 +49,14 @@ AI를 '쓰는 것'과 '잘 쓰는 것'의 차이를 재는 3단계 진단 서비
 | 2025 | 제4회 창의적 SW 프로그램 경진대회 빅데이터 분석 부문 우수상 | 명지대학교 |
 | 2025 | 캡스톤디자인(AI) 포트폴리오 경진대회 우수상 | 명지대학교 |
 
-**논문**
+## 📄 Publications
 
 - 「미디어 이용 행태로 본 미디어 정보의 비판적 수용 예측: 랜덤 포레스트와 SHAP 해석」<br/>정다인, **우은비**, 김수현, 이한준 · *한국정보기술학회논문지* 24(5), 2026 · [KCI](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003339107)
 - 「머신러닝 기반 랭킹 학습(LTR) 기법을 활용한 경마 예측 및 웹 서비스 개발」<br/>소유빈, **우은비**, 이한준 · *한국컴퓨터정보학회논문지* 30(11), 2025 · [KCI](https://journal.kci.go.kr/jksci/archive/articleView?artiId=ART003266151) · [DBpia](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12481177)
 
-**Tableau 대시보드**
-
-- [공공 생리대 최적 입지 선정](https://public.tableau.com/views/_17650845859640/1) — 서비스 권역 커버율 41.64% → 88.74%
-- [고령 인구를 위한 AI 기반 공공 온디맨드 모빌리티 서비스 제안](https://public.tableau.com/views/AI_17624895490700/sheet0)
-
-</details>
-
 <br/>
 
 ## 🧩 Activities
-
-- **2026** BOAZ 빅데이터 분석 동아리 공동대표
-- **2025** B.D.A.I 빅데이터 분석 연합 학회 운영진 · 데이터팀장
-- **2023 – 2025** 명대신문 뉴미디어부 에디터 → 부장 → 편집위원
-
-<details>
-<summary>전체 활동 보기</summary>
-<br/>
 
 | 기간 | 활동 |
 |---|---|
@@ -89,8 +67,6 @@ AI를 '쓰는 것'과 '잘 쓰는 것'의 차이를 재는 3단계 진단 서비
 | 2025.07 – 2025.08 | LG Aimers 7기 |
 | 2025.03 – 2025.08 | 빅데이터 분석 학회 B.D.A 10기 · SQL 기초 연습반 수료 |
 | 2023.03 – 2025.08 | 명지대학교 학보사 「명대신문」 뉴미디어부 · 수습에디터 → 정에디터 → 뉴미디어부장 → 편집위원 |
-
-</details>
 
 <br/>
 
@@ -118,3 +94,5 @@ AI를 '쓰는 것'과 '잘 쓰는 것'의 차이를 재는 3단계 진단 서비
 <div align="center">
   <img src="./profile/stats.svg" alt="GitHub stats" />
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:93C5FD,100:C4B5FD&height=100&section=footer" width="100%" alt="footer"/>
