@@ -1,10 +1,12 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C4B5FD,100:93C5FD&height=200&section=header&text=EunBi%20Woo&fontSize=56&fontColor=1F2937&fontAlignY=36&desc=Planning%20%C2%B7%20Data%20%C2%B7%20Design%20%C2%B7%20Dev&descSize=20&descAlignY=58" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C4B5FD,100:93C5FD&height=180&section=header&text=Planning%20%C2%B7%20Data%20%C2%B7%20Design%20%C2%B7%20Dev&fontSize=40&fontColor=1F2937&fontAlignY=40" width="100%" alt="header"/>
 
 # 기획하고, 만들고, 데이터로 확인하는 우은비입니다 👋
 
 <a href="https://www.linkedin.com/in/eunbi-woo-92907430b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://www.behance.net/gallery/259277109/POOKIE-AI-"><img src="https://img.shields.io/badge/Behance-1769FF?style=flat-square&logo=behance&logoColor=white" alt="Behance"/></a> <a href="mailto:woeeunbee@gmail.com"><img src="https://img.shields.io/badge/Email-8A6CF0?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 
-명지대학교 경영정보학과 · 데이터 분석, 서비스 기획, AI 서비스에 관심이 많아요.
+🎓 **명지대학교 경영정보학과** (2022.03 – 2026.08)
+
+데이터 분석, 서비스 기획, AI 서비스에 관심이 많아요.
 
 <br/>
 
